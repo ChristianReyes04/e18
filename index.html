@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2P Dice Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="nav-top">
+        <h1>First Player to reach 100 wins</h1>
+        <button class="btn-again">🆕New Game</button>
+        <img src="dice-5.png" alt="Dice" class="dice">
+    </nav>
+    <main>
+        <section class="Player1 active">
+            <h2>Player 1</h2>
+            <p class="P1-total-score">0</p>
+            <div class="current-score">
+                <h3>Current</h3>
+                <p class="P1-current-score">0</p>
+            </div>
+        </section>
+        <section class="Player2">
+            <h2>Player 2</h2>
+            <p class="P2-total-score">0</p>
+            <div class="current-score">
+                <h3>Current</h3>
+                <p class="P2-current-score">0</p>
+            </div>
+        </section>
+        <nav class="nav-bottom">
+            <button class="btn-roll-dice">🎲Roll Dice</button>
+            <button class="btn-hold">💯Hold</button>
+        </nav>
+    </main>
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</body>
+</html>

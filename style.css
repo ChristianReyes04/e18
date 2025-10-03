@@ -1,0 +1,218 @@
+@import url('https://fonts.googleapis.com/css?family=Press+Start+2P&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: inherit;
+}
+
+html {
+  font-size: 62.5%;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Press Start 2P', sans-serif;
+  color: #eee;
+  background-color: #0E677C;
+}
+
+header {
+    position: relative;
+    align-items: center;
+    text-align: center;
+}
+
+h1 {
+    color: #000000;
+    font-size: 3rem;
+    margin-bottom: 3rem;
+    margin: 3rem;
+}
+
+main {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    background-color: #08306b;
+    min-height: 100vh;
+}
+
+.nav-top {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    position: absolute;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
+.nav-top button {
+    font-family: 'Press Start 2P', sans-serif;
+    font-size: 1.5rem;
+    padding: 1rem 2rem;
+    border: none;
+    background-color: #deebf7;
+    color: #222;
+    cursor: pointer;
+    border-radius: 40px;
+}
+.nav-top button:hover {
+    background-color: #2171b5;
+    color: #eee;
+    transition: all 0.3s;
+}
+
+.dice {
+    width: 8rem;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+    display: block;
+}
+
+.nav-bottom {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    z-index: 1000;
+    margin-bottom: 20px;
+}
+.nav-bottom button {
+    font-family: 'Press Start 2P', sans-serif;
+    font-size: 1.5rem;
+    padding: 1rem 2rem;
+    border: none;
+    background-color: #deebf7;
+    color: #222;
+    cursor: pointer;
+    border-radius: 40px;
+    gap: 1rem;
+    margin: 1rem;
+}
+.nav-bottom button:hover {
+    background-color: #2171b5;
+    color: #eee;
+    transition: all 0.3s;
+}
+
+.Player1,
+.Player2 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    width: 40%;
+    height: 100vh;
+    transition: box-shadow 0.3s, border 0.3s;
+}
+
+.Player1 {
+    background-color: #9ecae1;
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+}
+
+.Player2 {
+    background-color: #9ecae1;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
+.Player1 h2,
+.Player2 h2 {
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+    font-size: 2rem;
+}
+
+.Player1 p,
+.Player2 p {
+    font-size: 4rem;
+}
+
+.Player1 div,
+.Player2 div {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+    width: 25rem;
+    border-radius: 20px;
+    gap: 2rem;
+    margin-top: 16rem;
+    color: black;
+    background-color: #deebf7;
+}
+
+.Player1 div h3,
+.Player2 div h3 {
+    font-size: 2rem;
+    color: #222;
+    margin-bottom: 2rem;
+}
+
+.Player1 div p,
+.Player2 div p {
+    font-size: 5rem;
+    color: #222;
+}
+
+/* Highlight active player */
+.Player1.active,
+.Player2.active {
+    box-shadow: 0 0 30px 10px #fff, 0 0 0 8px #4292c6 inset; /* replaced yellow with blue */
+    background-color: #4292c6 !important;
+    z-index: 2;
+}
+
+/* Winner style */
+.Player1.winner,
+.Player2.winner {
+    background-color: #08306b !important;
+    color: #fff !important;
+    box-shadow: 0 0 40px 20px #f7fbff, 0 0 0 8px #fff inset;
+}
+
+.btn-again.winner-blink {
+    animation: colorBlink 0.7s linear infinite;
+}
+
+@keyframes colorBlink {
+    0%   { background-color: #deebf7; color: #222; }
+    25%  { background-color: #43a047; color: #fff; }
+    50%  { background-color: #ffd700; color: #222; }
+    75%  { background-color: #e53935; color: #fff; }
+    100% { background-color: #2171b5; color: #fff; }
+}
+
+@media (max-width: 900px) {
+    main {
+        flex-direction: column;
+    }
+    .Player1,
+    .Player2 {
+        width: 90vw;
+        height: 40vh;
+        margin-bottom: 2rem;
+        border-radius: 20px;
+    }
+    .Player1 div,
+    .Player2 div {
+        width: 90vw;
+        margin-top: 2rem;
+    }
+}
+
+
